@@ -3,7 +3,7 @@
 <img src="./assets/banner.svg" width="100%" alt="archnexus707 // domain expansion" />
 
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=900&color=A855F7&center=true&vCenter=true&width=760&height=44&lines=%3E+PURPLE+TEAM+OPERATOR+%40+OWNTECHSICT+COMPANY+LIMITED;%3E+RED+TEAM+%2F%2F+ADVERSARY+EMULATION;%3E+WEB+%26+ACTIVE+DIRECTORY+EXPLOITATION;%3E+DAR+ES+SALAAM+%2F%2F+TANZANIA" alt="status" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=900&color=A855F7&center=true&vCenter=true&width=760&height=44&lines=%3E+HEAD+OF+CYBERSECURITY+%40+OWNTECHSICT+COMPANY+LIMITED;%3E+RED+TEAM+%2F%2F+ADVERSARY+EMULATION;%3E+WEB+%26+ACTIVE+DIRECTORY+EXPLOITATION;%3E+DAR+ES+SALAAM+%2F%2F+TANZANIA" alt="status" />
 </a>
 
 </div>
