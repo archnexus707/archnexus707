@@ -35,6 +35,24 @@
 
 <div align="center">
 
+## `// CVEs`
+
+| CVE | Project | Finding | Advisory |
+|---|---|---|---|
+| [CVE-2026-100410](https://www.cve.org/CVERecord?id=CVE-2026-100410) | Chimera Scan | Stored XSS in HTML reports | [GHSA-q947-2665-qrqm](https://github.com/takorunikatora/chimera-scan/security/advisories/GHSA-q947-2665-qrqm) |
+| [CVE-2026-145638](https://www.cve.org/CVERecord?id=CVE-2026-145638) | Snipe-IT | Cross-company licence seat reassignment | [GHSA-ggx3-23mh-96xr](https://github.com/grokability/snipe-it/security/advisories/GHSA-ggx3-23mh-96xr) |
+| [CVE-2026-149210](https://www.cve.org/CVERecord?id=CVE-2026-149210) | Corteza | Missing authorization on attachments (shared credit) | [GHSA-jvjg-fj8j-x7qm](https://github.com/cortezaproject/corteza/security/advisories/GHSA-jvjg-fj8j-x7qm) |
+
+**44 published GitHub security advisories** · 5 critical · 18 high · 18 medium · 3 low
+
+Hall of Fame: [Wageningen University & Research](https://www.wur.nl/en/about-wur/organisation-profile/good-governance/information-security/hall-fame-responsible-disclosure) · [HAN University of Applied Sciences](https://www.hanuniversity.com/en/about-us/contact/responsible-disclosure/)
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<div align="center">
+
 ## `// LANGUAGES`
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=fff" />
