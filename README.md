@@ -42,8 +42,10 @@
 | [CVE-2026-100410](https://www.cve.org/CVERecord?id=CVE-2026-100410) | Chimera Scan | Stored XSS in HTML reports | [GHSA-q947-2665-qrqm](https://github.com/takorunikatora/chimera-scan/security/advisories/GHSA-q947-2665-qrqm) |
 | [CVE-2026-145638](https://www.cve.org/CVERecord?id=CVE-2026-145638) | Snipe-IT | Cross-company licence seat reassignment | [GHSA-ggx3-23mh-96xr](https://github.com/grokability/snipe-it/security/advisories/GHSA-ggx3-23mh-96xr) |
 | [CVE-2026-149210](https://www.cve.org/CVERecord?id=CVE-2026-149210) | Corteza | Missing authorization on attachments (shared credit) | [GHSA-jvjg-fj8j-x7qm](https://github.com/cortezaproject/corteza/security/advisories/GHSA-jvjg-fj8j-x7qm) |
+| [CVE-2026-161178](https://www.cve.org/CVERecord?id=CVE-2026-161178) | Arkeep | Argument injection to OS command execution on agents | [GHSA-75rg-4ppf-pq7g](https://github.com/arkeep-io/arkeep/security/advisories/GHSA-75rg-4ppf-pq7g) |
+| [CVE-2026-161180](https://www.cve.org/CVERecord?id=CVE-2026-161180) | Borg Backup Server | Privately reported vulnerability, fixed v2.94.1 | [GHSA-w6m3-j4cx-8m67](https://github.com/marcpope/borgbackupserver/security/advisories/GHSA-w6m3-j4cx-8m67) |
 
-**51 published GitHub security advisories** · 6 critical · 21 high · 21 medium · 3 low
+**51 published GitHub security advisories** · 4 critical · 21 high · 21 medium · 3 low
 
 Hall of Fame: [Wageningen University & Research](https://www.wur.nl/en/about-wur/organisation-profile/good-governance/information-security/hall-fame-responsible-disclosure) · [HAN University of Applied Sciences](https://www.hanuniversity.com/en/about-us/contact/responsible-disclosure/)
 
