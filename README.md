@@ -47,7 +47,7 @@
 
 **51 published GitHub security advisories** · 4 critical · 21 high · 21 medium · 3 low
 
-Hall of Fame: [Wageningen University & Research](https://www.wur.nl/en/about-wur/organisation-profile/good-governance/information-security/hall-fame-responsible-disclosure) · [HAN University of Applied Sciences](https://www.hanuniversity.com/en/about-us/contact/responsible-disclosure/)
+Hall of Fame: [Wageningen University & Research](https://www.wur.nl/en/about-wur/organisation-profile/good-governance/information-security/hall-fame-responsible-disclosure) · [HAN University of Applied Sciences](https://www.hanuniversity.com/en/about-us/contact/responsible-disclosure/) · [Snipe-IT](https://snipeitapp.com/thanks)
 
 </div>
 
